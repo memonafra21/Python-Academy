@@ -1,0 +1,4 @@
+time,total,wins,losses,draws,choices
+2026-01-01 20:05:14,4,2,0,2,"['stone', 'paper', 'scissors', 'paper']"
+2026-01-01 20:06:07,3,0,2,1,"['stone', 'paper', 'scissors']"
+2026-01-01 20:10:24,3,1,2,0,"['paper', 'stone', 'scissors']"
