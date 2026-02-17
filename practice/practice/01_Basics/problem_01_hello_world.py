@@ -35,7 +35,8 @@ print(f"Age: {age}")
 print(f"Favorite Language: {language}")
 
 # Combined sentence using f-string
-print(f"My name is {name}, I am {age} years old, and I love {language}!")
+print(f"My name is {name}, I am {age} years old, and I love {language}!")  
+# name 
 
 
 
